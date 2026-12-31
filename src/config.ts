@@ -5,7 +5,7 @@ export const SITE: Site = {
   author: "Jared Hasson",
   desc: "My tech blog – dive into things I'm learning, making, or just want to talk about.",
   title: "JaredEzz",
-  ogImage: "astropaper-og.jpg",
+  ogImage: "og-jaredezz.png",
   lightAndDarkMode: true,
   postPerPage: 3,
 };

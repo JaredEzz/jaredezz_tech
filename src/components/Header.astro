@@ -22,12 +22,28 @@ const { activeNav } = Astro.props;
           LOGO_IMAGE.enable ? (
             <img
               src={LOGO_IMAGE.svg ? logoSVG : logoPNG}
-              alt="AstroPaper Logo"
+              alt="JaredEzz Logo"
               width={LOGO_IMAGE.width}
               height={LOGO_IMAGE.height}
             />
           ) : (
-            "JaredEzz.tech"
+            <span class="brand-lockup">
+              <img
+                src="/logo-light.svg"
+                alt=""
+                width="30"
+                height="30"
+                class="brand-mark brand-mark-light"
+              />
+              <img
+                src="/logo-dark.svg"
+                alt=""
+                width="30"
+                height="30"
+                class="brand-mark brand-mark-dark"
+              />
+              <span>JaredEzz.tech</span>
+            </span>
           )
         }
       </a>
@@ -130,6 +146,21 @@ const { activeNav } = Astro.props;
   }
   .logo {
     @apply absolute py-1 text-xl font-semibold sm:static sm:text-2xl;
+  }
+  .brand-lockup {
+    @apply inline-flex items-center gap-2.5;
+  }
+  .brand-mark {
+    @apply h-7 w-7 shrink-0 sm:h-8 sm:w-8;
+  }
+  .brand-mark-dark {
+    display: none;
+  }
+  :global(html[data-theme="dark"]) .brand-mark-light {
+    display: none;
+  }
+  :global(html[data-theme="dark"]) .brand-mark-dark {
+    display: block;
   }
   .hamburger-menu {
     @apply self-end p-2 sm:hidden;
