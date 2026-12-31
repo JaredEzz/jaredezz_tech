@@ -29,18 +29,11 @@ const { activeNav } = Astro.props;
           ) : (
             <span class="brand-lockup">
               <img
-                src="/logo-light.svg"
+                src="/logo-studio.png"
                 alt=""
                 width="30"
                 height="30"
-                class="brand-mark brand-mark-light"
-              />
-              <img
-                src="/logo-dark.svg"
-                alt=""
-                width="30"
-                height="30"
-                class="brand-mark brand-mark-dark"
+                class="brand-mark"
               />
               <span>JaredEzz.tech</span>
             </span>
@@ -152,15 +145,6 @@ const { activeNav } = Astro.props;
   }
   .brand-mark {
     @apply h-7 w-7 shrink-0 sm:h-8 sm:w-8;
-  }
-  .brand-mark-dark {
-    display: none;
-  }
-  :global(html[data-theme="dark"]) .brand-mark-light {
-    display: none;
-  }
-  :global(html[data-theme="dark"]) .brand-mark-dark {
-    display: block;
   }
   .hamburger-menu {
     @apply self-end p-2 sm:hidden;
