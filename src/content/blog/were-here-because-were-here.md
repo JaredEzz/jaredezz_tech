@@ -35,7 +35,7 @@ I say *was*, because using LLMs to program these days is anything but fulfilling
 
 Now we sit and type or talk or draw our prompts, and the machines do our bidding. It feels so easy a monkey could do it, and honestly, we're basically seeing that. Streamers and CEOs, linkedin and twitter influencers, it seems everyone these days is vibe coding something. And even though those of us who made software before LLMs know that our domain expertise and problem-space familiarity should still mean something, it's so much harder to quantify and I still have existential crises about the way I internally feel about my value and ability to contribute to society, daily.
 
-![](/assets/were-here-because-were-here/edited_73f1c985-fa3d-4a1f-86f7-55c8f42b31ec8869119887674298700%201.jpg)
+![](/assets/were-here-because-were-here/edited-photo.jpg)
 
 My apologies, I didn't mean for this to be all doom and gloom – the intent going into writing this blog post was to be hopeful, so I'll try and turn that around now. The reason humanity invented software and computers wasn't *just* to make cool things for the sake of the code itself. I'd like to think it was also and maybe even more importantly, to accomplish the **tasks** that software enables and facilitates through repeatable, dependable actions and outputs. 
 
