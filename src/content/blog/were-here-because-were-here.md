@@ -63,3 +63,4 @@ Let's all pray it doesn't suck
 
 ![](/assets/were-here-because-were-here/30503.png)
 
+[xkcd #948, “AI”](https://xkcd.com/948/), published September 7, 2011.
