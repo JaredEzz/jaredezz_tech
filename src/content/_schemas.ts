@@ -4,6 +4,7 @@ export const blogSchema = z
   .object({
     author: z.string().optional(),
     pubDatetime: z.date(),
+    pubTimezone: z.string().optional(),
     title: z.string(),
     subtitle: z.string().optional(),
     postSlug: z.string().optional(),

@@ -2,11 +2,17 @@ import { LOCALE } from "@config";
 
 export interface Props {
   datetime: string | Date;
+  timeZone?: string;
   size?: "sm" | "lg";
   className?: string;
 }
 
-export default function Datetime({ datetime, size = "sm", className }: Props) {
+export default function Datetime({
+  datetime,
+  timeZone,
+  size = "sm",
+  className,
+}: Props) {
   return (
     <div className={`flex items-center space-x-2 opacity-80 ${className}`}>
       <svg
@@ -21,22 +27,27 @@ export default function Datetime({ datetime, size = "sm", className }: Props) {
       </svg>
       <span className="sr-only">Posted on:</span>
       <span className={`italic ${size === "sm" ? "text-sm" : "text-base"}`}>
-        <FormattedDatetime datetime={datetime} />
+        <FormattedDatetime datetime={datetime} timeZone={timeZone} />
       </span>
     </div>
   );
 }
 
-const FormattedDatetime = ({ datetime }: { datetime: string | Date }) => {
+const FormattedDatetime = ({
+  datetime,
+  timeZone,
+}: Pick<Props, "datetime" | "timeZone">) => {
   const myDatetime = new Date(datetime);
 
   const date = myDatetime.toLocaleDateString(LOCALE, {
+    timeZone,
     year: "numeric",
     month: "long",
     day: "numeric",
   });
 
   const time = myDatetime.toLocaleTimeString(LOCALE, {
+    timeZone,
     hour: "2-digit",
     minute: "2-digit",
   });

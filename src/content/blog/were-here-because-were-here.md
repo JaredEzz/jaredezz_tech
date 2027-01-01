@@ -1,10 +1,10 @@
 ---
 author: JaredEzz
-pubDatetime: 2027-01-01T06:00:00.000Z
+pubDatetime: 2026-12-31T23:59:00-07:00
+pubTimezone: America/Denver
 title: "We're here because we're here"
 subtitle: "What happens when the thing you dreamed of becoming becomes less meaningful to you, even as your ability to create the things you dreamed of creating becomes almost limitless?"
 postSlug: were-here-because-were-here
-draft: true
 tags:
   - personal
   - software
@@ -53,9 +53,8 @@ Unfortunately there have always been bad actors - individuals, corporations, nat
 But I think this year I'll try to focus more on the positive end. Coding, even quality code, is more attainable than ever before, at an astounding speed. I can mourn the days where it was beneficial to spend time in the weeds, and still appreciate that no matter how we build software, it should still be for the purpose of enriching our lives.
 
 We're here because we're here because we're here because we're here (sung to the tune of Auld Lang Syne) [link](https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne?hl=en-US) 
-<div aria-label="Empty audio player placeholder" style="height:130px;width:100%;border:1px solid currentColor;border-radius:8px;display:flex;align-items:center;justify-content:center;opacity:.65;margin:1.5rem 0;">
-  <span>Audio player preview</span>
-</div>
+
+<iframe title="The Anthropocene Reviewed: Auld Lang Syne" frameborder="0" scrolling="no" height="130" width="100%" src="https://www.wnyc.org/widgets/ondemand_player/wnycstudios/#file=/audio/json/980588/&amp;share=1"></iframe>
 
 Happy new year  
 Let's all pray it doesn't suck
