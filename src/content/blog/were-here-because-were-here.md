@@ -49,7 +49,8 @@ And at the end of the day, I think I still need to remember that software is mea
 Unfortunately there have always been bad actors - individuals, corporations, nation states - who will use cutting edge tech for the purposes of distraction, commercialization, and other nefarious goals. It's depressing how the number of CVEs has skyrocketed, and LLMs being used to accelerate the planning of pointless conflicts like the Iranian War. I'm also deeply disheartened by the economic effects & systemic issues around the resources poured into these technical advancements, and the morality of labs stealing information to train models and then funding its destruction to pull up the proverbial ladder. that's all a topic for another post at this point.
 
 ![](/assets/were-here-because-were-here/cve-icu-cves-by-year.png)
-(Source: [https://cve.icu](https://cve.icu))
+
+[CVEs published each year](https://cve.icu)
 
 But I think this year I'll try to focus more on the positive end. Coding, even quality code, is more attainable than ever before, at an astounding speed. I can mourn the days where it was beneficial to spend time in the weeds, and still appreciate that no matter how we build software, it should still be for the purpose of enriching our lives.
 
