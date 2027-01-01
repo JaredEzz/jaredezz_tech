@@ -5,6 +5,7 @@ pubTimezone: America/Denver
 title: "We're here because we're here"
 subtitle: "What happens when the thing you dreamed of becoming becomes less meaningful to you, even as your ability to create the things you dreamed of creating becomes almost limitless?"
 postSlug: were-here-because-were-here
+featured: true
 tags:
   - personal
   - software
